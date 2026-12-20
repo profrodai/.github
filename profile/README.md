@@ -55,6 +55,14 @@ A self-paced field guide to harness engineering. Follow a working agent through 
 
 > **If you can see the diff, you can reproduce it. If you can reproduce it, you understand it.**
 
+### The reference agent
+
+#### [sovereign-agent](https://github.com/profrodai/sovereign-agent)
+
+A basic always-on AI agent in Python, small enough to read in a sitting. Tools, memory, permissions, evaluation and recovery, each in code you can run and change.
+
+Worked examples live in **[sovereign-agent-resources](https://github.com/profrodai/sovereign-agent-resources)**.
+
 ## What lives in this organization
 
 - **Course companions**: exercises, reference implementations and sources for each course
@@ -72,8 +80,8 @@ The lessons on building systems around models come from running them. These are 
 | **[pomar](https://github.com/rodriveracom/pomar)** | Isolated, disposable agent environments on Apple silicon. |
 | **[harnessdoctor](https://github.com/rodriveracom/harnessdoctor)** | One page showing what every coding-agent session is doing and which ones need you. |
 | **[openpassword](https://github.com/rodriveracom/openpassword)** | Self-hosted credential manager and model router, with scoped, revocable grants per agent. |
-| **[openagentinbox](https://github.com/rodriveracom/openagentinbox)** | Fast inter-agent communication |
-| **[nonlinear](https://github.com/rodriveracom/nonlinear)** | Productivity system in the agentic era |
+| **[openagentinbox](https://github.com/rodriveracom/openagentinbox)** | <!-- one line --> |
+| **[nonlinear](https://github.com/rodriveracom/nonlinear)** | <!-- one line --> |
 
 Each one becomes a lesson when there is a measurement worth teaching.
 
