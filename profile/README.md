@@ -80,8 +80,7 @@ The lessons on building systems around models come from running them. These are 
 | **[pomar](https://github.com/rodriveracom/pomar)** | Isolated, disposable agent environments on Apple silicon. |
 | **[harnessdoctor](https://github.com/rodriveracom/harnessdoctor)** | One page showing what every coding-agent session is doing and which ones need you. |
 | **[openpassword](https://github.com/rodriveracom/openpassword)** | Self-hosted credential manager and model router, with scoped, revocable grants per agent. |
-| **[openagentinbox](https://github.com/rodriveracom/openagentinbox)** | <!-- one line --> |
-| **[nonlinear](https://github.com/rodriveracom/nonlinear)** | <!-- one line --> |
+| **[openagentinbox](https://github.com/rodriveracom/openagentinbox)** | Ultra fast inter-agent communication. |
 
 Each one becomes a lesson when there is a measurement worth teaching.
 
